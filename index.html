@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>EMPANADAS WIST'UPIKU</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">WIST'UPIKU</div>
+    <ul class="nav-menu">
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#reserva">Reserva</a></li>
+      <li><a href="#pedido">Pedido</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  <header class="hero">
+    <h1></h1>
+    <p></p>
+  </header>
+
+  <section id="menu" class="menu-section">
+    <h2>Menú Destacado</h2>
+    <div class="cards"></div>
+    <div class="acciones">
+      <input id="new-item" type="text" placeholder="Nombre dela Empanada" />
+      <input id="img-url" type="url" placeholder="URL imagen" />
+      <button id="btn-add">Agregar Empanada</button>
+    </div>
+  </section>
+
+  <section id="reserva" class="reserva">
+    <h2>Reserva tu mesa</h2>
+    <form id="form-reserva">
+      <input id="res-date" type="date" required />
+      <input id="res-time" type="time" required />
+      <input id="res-people" type="number" min="1" required placeholder="Personas" />
+      <button type="submit">Reservar</button>
+    </form>
+    <div class="message" id="res-msg"></div>
+  </section>
+
+  <section id="pedido" class="pedido">
+    <h2>Hacer un pedido</h2>
+    <select id="select-menu"></select>
+    <input id="order-qty" type="number" min="1" value="1" />
+    <button id="btn-order">Pedir</button>
+    <div class="message" id="order-msg"></div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <form id="form-contact">
+      <input id="contact-name" type="text" required placeholder="Nombre" />
+      <input id="contact-email" type="email" required placeholder="Email" />
+      <textarea id="contact-msg-input" required placeholder="Mensaje"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <div class="message" id="contact-msg"></div>
+  </section>
+
+  <footer>&copy; 2025 WIST'UPIKU</footer>
+  <script src="script.js"></script>
+</body>
+</html>
